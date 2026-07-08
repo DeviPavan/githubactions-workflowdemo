@@ -1,6 +1,6 @@
 ---
 Name: workflow1-runs linux commands 
-on: workflow_dispatch
+on: workflow-dispatch
 jobs:
   job1: 
     runs-on: ubuntu-latest
