@@ -1,16 +1,19 @@
----
-Name: workflow1-runs linux commands 
-on: workflow-dispatch
+name: workflow1-runs linux commands
+
+on:
+  workflow_dispatch:
+
 jobs:
-  job1: 
+  job1:
     runs-on: ubuntu-latest
-    steps: 
-    - name: execute a linux command
-    run: echo "HEllo"
-  job2: 
+    steps:
+      - name: Execute a Linux command
+        run: echo "Hello"
+
+  job2:
     runs-on: ubuntu-24.04
-    steps: 
-    - name: executes set of linux commands
-      run: |
-        hostname -S
-        echo :Thank You"
+    steps:
+      - name: Execute a set of Linux commands
+        run: |
+          hostname
+          echo "Thank You"
